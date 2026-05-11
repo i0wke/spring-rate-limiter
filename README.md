@@ -44,5 +44,9 @@ Redis INCR operation is atomic, helping prevent race conditions during concurren
 
 ### Start Redis
 
-```bash
-brew services start redis
+```bash 
+brew services start redis 
+
+## Architecture Flow
+
+![Architecture](architecture-diagram.png)
